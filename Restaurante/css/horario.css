@@ -1,0 +1,81 @@
+/* Estilo general */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f2e9;
+    color: #333333;
+    margin: 0;
+}
+
+/* Tabla del horario */
+table {
+    width: 90%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 4px 10px #cccccc;
+}
+
+/* Título de la tabla */
+caption {
+    font-size: 30px;
+    font-weight: bold;
+    color: #556b2f;
+    padding: 20px;
+}
+
+/* Encabezados */
+thead {
+    background-color: #556b2f;
+    color: white;
+}
+
+/* Celdas de la tabla */
+th {
+    border: 1px solid #cccccc;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Horario de apertura */
+tbody {
+    background-color: #e8efd9;
+}
+
+/* Primera columna */
+tbody th:first-child {
+    background-color: #6b8e23;
+    color: white;
+}
+
+/* Lunes cerrado */
+tbody th:nth-child(2) {
+    background-color: #b71c1c;
+    color: white;
+}
+
+/* Navegación */
+nav {
+    text-align: center;
+    margin: 30px;
+}
+
+nav a {
+    display: inline-block;
+    background-color: #6b8e23;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background-color: #3e5022;
+}
+
+/* Pie de página */
+footer {
+    background-color: #3e5022;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

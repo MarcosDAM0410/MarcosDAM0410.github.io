@@ -1,0 +1,79 @@
+/* Estilo general */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f2e9;
+    color: #333333;
+    margin: 0;
+}
+
+/* Cabecera */
+header {
+    background-color: #556b2f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Contenido principal */
+main {
+    background-color: white;
+    text-align: center;
+    width: 80%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #cccccc;
+}
+
+/* Imagen del restaurante */
+img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Títulos */
+h2 {
+    color: #556b2f;
+    font-size: 26px;
+}
+
+/* Navegación */
+nav {
+    text-align: center;
+    padding: 15px;
+}
+
+/* Lista de recetas */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: inline-block;
+}
+
+/* Enlaces y botones */
+a {
+    display: inline-block;
+    background-color: #6b8e23;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin: 8px;
+    border-radius: 6px;
+}
+
+/* Efecto al pasar el ratón */
+a:hover {
+    background-color: #3e5022;
+}
+
+/* Pie de página */
+footer {
+    background-color: #3e5022;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

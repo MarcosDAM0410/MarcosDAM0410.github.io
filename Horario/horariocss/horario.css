@@ -1,0 +1,91 @@
+/* Estilo general */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3e8ff;
+    color: #333333;
+    margin: 0;
+}
+
+/* Tabla del horario */
+table {
+    width: 90%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 4px 10px #c4b5fd;
+}
+
+/* Título del horario */
+caption {
+    font-size: 30px;
+    font-weight: bold;
+    color: #6b21a8;
+    padding: 20px;
+}
+
+/* Encabezados de la tabla */
+thead {
+    background-color: #7e22ce;
+    color: white;
+}
+
+/* Celdas */
+th {
+    border: 1px solid #c084fc;
+    padding: 18px;
+    text-align: center;
+}
+
+/* Colores alternados de las filas */
+tbody tr:nth-child(odd) {
+    background-color: #f3e8ff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #fce7f3;
+}
+
+/* Columna de las horas */
+tbody th:first-child {
+    background-color: #9333ea;
+    color: white;
+}
+
+/* Recreo */
+th[colspan="5"] {
+    background-color: #db2777;
+    color: white;
+}
+
+/* Efecto al pasar el ratón */
+tbody th:hover {
+    background-color: #c084fc;
+    color: white;
+}
+
+/* Navegación */
+nav {
+    text-align: center;
+    margin: 30px;
+}
+
+nav a {
+    display: inline-block;
+    background-color: #7e22ce;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+nav a:hover {
+    background-color: #db2777;
+}
+
+/* Pie de página */
+footer {
+    background-color: #581c87;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
