@@ -19,19 +19,19 @@ table {
 caption {
     font-size: 30px;
     font-weight: bold;
-    color: #6b21a8;
+    color: #4b0034;
     padding: 20px;
 }
 
 /* Encabezados de la tabla */
 thead {
-    background-color: #7e22ce;
+    background-color: #ff00f2;
     color: white;
 }
 
 /* Celdas */
 th {
-    border: 1px solid #c084fc;
+    border: 1px solid #30303000;
     padding: 18px;
     text-align: center;
 }
